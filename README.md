@@ -1,4 +1,4 @@
-# Hi there, I'm Tazkia Nafisa Ilmi👋
+# Hi there, I'm Tazkia Nafisa 👋
 
 **Early Childhood Education Student | Aspiring Educator & Administrative Operational Support**
 📍 Based in Indonesia 🇮🇩
